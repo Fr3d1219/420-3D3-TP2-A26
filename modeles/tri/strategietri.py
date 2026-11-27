@@ -3,5 +3,5 @@ from abc import ABC, abstractmethod
 class StrategieTri(ABC):
     
     @abstractmethod
-    def triage(self, enfant):
-        pass
+    def triage(self, tri: str) -> str:
+        pass 
