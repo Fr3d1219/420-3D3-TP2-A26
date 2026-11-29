@@ -7,7 +7,7 @@ class Composant(ABC):
         pass
 
     @abstractmethod
-    def nb_item(self):
+    def nb_items(self):
         pass
 
     @abstractmethod
